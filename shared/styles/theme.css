@@ -1,0 +1,57 @@
+:root {
+  --color-bg-dark: #050510;
+  --color-panel: #0f1020;
+  --color-primary: #06b6d4; /* Cyan/Cyber */
+  --color-secondary: #2563eb; /* Blue/Obelisk */
+  --color-accent: #eab308; /* Gold/Ra */
+  --color-danger: #dc2626; /* Red/Slifer */
+  --color-text: #e2e8f0;
+  --color-text-dim: #94a3b8;
+  
+  --font-display: 'Russo One', sans-serif;
+  --font-tech: 'Orbitron', monospace;
+  --font-body: 'Teko', sans-serif;
+  
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  
+  --shadow-neon-blue: 0 0 10px rgba(6, 182, 212, 0.5), 0 0 20px rgba(6, 182, 212, 0.3);
+  --shadow-panel: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+}
+
+body {
+  background-color: var(--color-bg-dark);
+  color: var(--color-text);
+  margin: 0;
+  font-family: var(--font-body);
+}
+
+.gx-panel {
+  clip-path: polygon(
+    10px 0, 100% 0, 
+    100% calc(100% - 10px), calc(100% - 10px) 100%, 
+    0 100%, 0 10px
+  );
+}
+
+.gx-button {
+  clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 0);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: var(--color-panel); 
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--color-secondary); 
+  border-radius: 0px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary); 
+}
